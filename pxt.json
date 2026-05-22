@@ -5,14 +5,14 @@
         "device": "*"
     },
     "files": [
-        "main.blocks",
-        "main.ts",
         "README.md",
-        "assets.json",
         "multiplayer-icons.ts"
     ],
     "testFiles": [
-        "test.ts"
+        "test.ts",
+        "main.blocks",
+        "main.ts",
+        "assets.json"
     ],
     "targetVersions": {
         "target": "4.0.14",

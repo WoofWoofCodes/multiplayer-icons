@@ -1,6 +1,8 @@
-namespace sprites {
+namespace controller {
+    
     //% shim=multiplayer::postIcon
     declare function postIcon(type: number, slot: number, im: Image): void;
+
     export enum PlayerIcons {
         //% block="1"
         One = 1,
@@ -11,6 +13,7 @@ namespace sprites {
         //% block="4"
         Four
     }
+
     export enum Emojis {
         //% block="1"
         One = 1,
